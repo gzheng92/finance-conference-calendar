@@ -6,485 +6,438 @@ METHOD:PUBLISH
 X-WR-CALNAME:Finance conferences and deadlines
 X-WR-TIMEZONE:America/Los_Angeles
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=European+Win
- ter+Finance+Conference
+URL:https://europeanwinterfinanceconference.wordpress.com/ewfc-2027-call-
+ for-papers/
 UID:european-winter-finance-conference-deadline@finance-conference-tracke
  r
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:Deadline: European Winter Finance Conference
 LOCATION:Saint-Gervais-les-Bains\, France
 DESCRIPTION:Submission deadline for European Winter Finance Conference. C
- onference: Jan 10–13\, 2027\, Saint-Gervais-les-Bains\, France.\nInform
- ed Discourse: https://informeddiscourse.com/discover?tab=conferences&q=Eu
- ropean+Winter+Finance+Conference
+ onference: Jan 10–13\, 2027\, Saint-Gervais-les-Bains\, France.\nWebsit
+ e: https://europeanwinterfinanceconference.wordpress.com/ewfc-2027-call-f
+ or-papers/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=European+Win
- ter+Finance+Conference
+URL:https://europeanwinterfinanceconference.wordpress.com/ewfc-2027-call-
+ for-papers/
 UID:european-winter-finance-conference-conference@finance-conference-trac
  ker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270114
 SUMMARY:European Winter Finance Conference
 LOCATION:Saint-Gervais-les-Bains\, France
 DESCRIPTION:Conference: Jan 10–13\, 2027\, Saint-Gervais-les-Bains\, Fr
- ance.\nInformed Discourse: https://informeddiscourse.com/discover?tab=con
- ferences&q=European+Winter+Finance+Conference
+ ance.\nWebsite: https://europeanwinterfinanceconference.wordpress.com/ewf
+ c-2027-call-for-papers/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Jackson+Hole
- +Finance+Group
+URL:https://jhfinance.web.unc.edu/
 UID:jackson-hole-finance-group-deadline@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:Deadline: Jackson Hole Finance Group
 LOCATION:Jackson Hole\, WY\, USA
 DESCRIPTION:Submission deadline for Jackson Hole Finance Group. Conferenc
- e: Jan 15–18\, 2027\, Jackson Hole\, WY\, USA.\nInformed Discourse: htt
- ps://informeddiscourse.com/discover?tab=conferences&q=Jackson+Hole+Financ
- e+Group
+ e: Jan 15–18\, 2027\, Jackson Hole\, WY\, USA.\nWebsite: https://jhfina
+ nce.web.unc.edu/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Jackson+Hole
- +Finance+Group
+URL:https://jhfinance.web.unc.edu/
 UID:jackson-hole-finance-group-conference@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270119
 SUMMARY:Jackson Hole Finance Group
 LOCATION:Jackson Hole\, WY\, USA
-DESCRIPTION:Conference: Jan 15–18\, 2027\, Jackson Hole\, WY\, USA.\nIn
- formed Discourse: https://informeddiscourse.com/discover?tab=conferences&
- q=Jackson+Hole+Finance+Group
+DESCRIPTION:Conference: Jan 15–18\, 2027\, Jackson Hole\, WY\, USA.\nWe
+ bsite: https://jhfinance.web.unc.edu/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=ASU+Sonoran+
- Winter+Finance+Conference
+URL:https://finance-conference.wpcarey.asu.edu/
 UID:asu-sonoran-winter-finance-conference-deadline@finance-conference-tra
  cker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Deadline: ASU Sonoran Winter Finance Conference
 LOCATION:Scottsdale\, AZ\, USA
 DESCRIPTION:Submission deadline for ASU Sonoran Winter Finance Conference
- . Conference: Feb 4–6\, 2027\, Scottsdale\, AZ\, USA.\nInformed Discour
- se: https://informeddiscourse.com/discover?tab=conferences&q=ASU+Sonoran+
- Winter+Finance+Conference
+ . Conference: Feb 4–6\, 2027\, Scottsdale\, AZ\, USA.\nWebsite: https:/
+ /finance-conference.wpcarey.asu.edu/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=ASU+Sonoran+
- Winter+Finance+Conference
+URL:https://finance-conference.wpcarey.asu.edu/
 UID:asu-sonoran-winter-finance-conference-conference@finance-conference-t
  racker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270207
 SUMMARY:ASU Sonoran Winter Finance Conference
 LOCATION:Scottsdale\, AZ\, USA
-DESCRIPTION:Conference: Feb 4–6\, 2027\, Scottsdale\, AZ\, USA.\nInform
- ed Discourse: https://informeddiscourse.com/discover?tab=conferences&q=AS
- U+Sonoran+Winter+Finance+Conference
+DESCRIPTION:Conference: Feb 4–6\, 2027\, Scottsdale\, AZ\, USA.\nWebsit
+ e: https://finance-conference.wpcarey.asu.edu/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=LSU+Finance+
- Mardi+Gras+Conference
+URL:https://www.lsu.edu/business/finance/finance-conference.php
 UID:lsu-finance-mardi-gras-conference-deadline@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:Deadline: LSU Finance Mardi Gras Conference
 LOCATION:Baton Rouge\, LA\, USA
 DESCRIPTION:Submission deadline for LSU Finance Mardi Gras Conference. Co
- nference: Feb 5–6\, 2027\, Baton Rouge\, LA\, USA.\nInformed Discourse:
-  https://informeddiscourse.com/discover?tab=conferences&q=LSU+Finance+Mar
- di+Gras+Conference
+ nference: Feb 5–6\, 2027\, Baton Rouge\, LA\, USA.\nWebsite: https://ww
+ w.lsu.edu/business/finance/finance-conference.php
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=LSU+Finance+
- Mardi+Gras+Conference
+URL:https://www.lsu.edu/business/finance/finance-conference.php
 UID:lsu-finance-mardi-gras-conference-conference@finance-conference-track
  er
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270207
 SUMMARY:LSU Finance Mardi Gras Conference
 LOCATION:Baton Rouge\, LA\, USA
-DESCRIPTION:Conference: Feb 5–6\, 2027\, Baton Rouge\, LA\, USA.\nInfor
- med Discourse: https://informeddiscourse.com/discover?tab=conferences&q=L
- SU+Finance+Mardi+Gras+Conference
+DESCRIPTION:Conference: Feb 5–6\, 2027\, Baton Rouge\, LA\, USA.\nWebsi
+ te: https://www.lsu.edu/business/finance/finance-conference.php
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/conferences/utah-winter-finance-confere
- nce-oumc6u
+URL:https://utahwfc.org/
 UID:utah-winter-finance-conference-conference@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270208
 SUMMARY:Utah Winter Finance Conference
 LOCATION:Snowbird\, UT\, USA
 DESCRIPTION:Conference: Feb 4–7\, 2027\, Snowbird\, UT\, USA. Deadline 
- unconfirmed: the site shows submissions closed but no date.\nInformed Dis
- course: https://informeddiscourse.com/conferences/utah-winter-finance-con
- ference-oumc6u
+ unconfirmed: the site shows submissions closed but no date.\nWebsite: htt
+ ps://utahwfc.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Finance+Down
- +Under%3A+Building+on+the+Best+from+the+Cellars+of+Finance
+URL:http://editorialexpress.com/conference/FDU2027
 UID:finance-down-under-deadline@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Deadline: Finance Down Under
 LOCATION:Melbourne\, Australia
 DESCRIPTION:Submission deadline for Finance Down Under. Conference: Feb 2
- 5–27\, 2027\, Melbourne\, Australia.\nInformed Discourse: https://infor
- meddiscourse.com/discover?tab=conferences&q=Finance+Down+Under%3A+Buildin
- g+on+the+Best+from+the+Cellars+of+Finance
+ 5–27\, 2027\, Melbourne\, Australia.\nWebsite: http://editorialexpress.
+ com/conference/FDU2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Finance+Down
- +Under%3A+Building+on+the+Best+from+the+Cellars+of+Finance
+URL:http://editorialexpress.com/conference/FDU2027
 UID:finance-down-under-conference@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270228
 SUMMARY:Finance Down Under
 LOCATION:Melbourne\, Australia
-DESCRIPTION:Conference: Feb 25–27\, 2027\, Melbourne\, Australia.\nInfo
- rmed Discourse: https://informeddiscourse.com/discover?tab=conferences&q=
- Finance+Down+Under%3A+Building+on+the+Best+from+the+Cellars+of+Finance
+DESCRIPTION:Conference: Feb 25–27\, 2027\, Melbourne\, Australia.\nWebs
+ ite: http://editorialexpress.com/conference/FDU2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=UBC+Winter+F
- inance+Conference
+URL:https://www.sauder.ubc.ca/thought-leadership/divisions/finance/confer
+ ences/winter-finance-conference
 UID:ubc-winter-finance-conference-deadline@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:Deadline: UBC Winter Finance Conference
 LOCATION:Whistler\, BC\, Canada
 DESCRIPTION:Submission deadline for UBC Winter Finance Conference. Confer
- ence: Feb 26–28\, 2027\, Whistler\, BC\, Canada.\nInformed Discourse: h
- ttps://informeddiscourse.com/discover?tab=conferences&q=UBC+Winter+Financ
- e+Conference
+ ence: Feb 26–28\, 2027\, Whistler\, BC\, Canada.\nWebsite: https://www.
+ sauder.ubc.ca/thought-leadership/divisions/finance/conferences/winter-fin
+ ance-conference
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=UBC+Winter+F
- inance+Conference
+URL:https://www.sauder.ubc.ca/thought-leadership/divisions/finance/confer
+ ences/winter-finance-conference
 UID:ubc-winter-finance-conference-conference@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270301
 SUMMARY:UBC Winter Finance Conference
 LOCATION:Whistler\, BC\, Canada
-DESCRIPTION:Conference: Feb 26–28\, 2027\, Whistler\, BC\, Canada.\nInf
- ormed Discourse: https://informeddiscourse.com/discover?tab=conferences&q
- =UBC+Winter+Finance+Conference
+DESCRIPTION:Conference: Feb 26–28\, 2027\, Whistler\, BC\, Canada.\nWeb
+ site: https://www.sauder.ubc.ca/thought-leadership/divisions/finance/conf
+ erences/winter-finance-conference
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Winter+Finan
- ce+Summit+in+Asia+2027
+URL:https://sites.google.com/view/wfs-asia/
 UID:winter-finance-summit-in-asia-deadline@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Deadline: Winter Finance Summit in Asia
 LOCATION:Iwate\, Japan
 DESCRIPTION:Submission deadline for Winter Finance Summit in Asia. Confer
- ence: Mar 1–4\, 2027\, Iwate\, Japan.\nInformed Discourse: https://info
- rmeddiscourse.com/discover?tab=conferences&q=Winter+Finance+Summit+in+Asi
- a+2027
+ ence: Mar 1–4\, 2027\, Iwate\, Japan.\nWebsite: https://sites.google.co
+ m/view/wfs-asia/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Winter+Finan
- ce+Summit+in+Asia+2027
+URL:https://sites.google.com/view/wfs-asia/
 UID:winter-finance-summit-in-asia-conference@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270305
 SUMMARY:Winter Finance Summit in Asia
 LOCATION:Iwate\, Japan
-DESCRIPTION:Conference: Mar 1–4\, 2027\, Iwate\, Japan.\nInformed Disco
- urse: https://informeddiscourse.com/discover?tab=conferences&q=Winter+Fin
- ance+Summit+in+Asia+2027
+DESCRIPTION:Conference: Mar 1–4\, 2027\, Iwate\, Japan.\nWebsite: https
+ ://sites.google.com/view/wfs-asia/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Bretton+Wood
- s+Accounting+and+Finance+Ski+Conference
+URL:https://www.brettonwoodsskiconference.com/
 UID:bretton-woods-accounting-and-finance-ski-conference-deadline@finance-
  conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:Deadline: Bretton Woods Accounting and Finance Ski Conference
 LOCATION:Bretton Woods\, NH\, USA
 DESCRIPTION:Submission deadline for Bretton Woods Accounting and Finance 
  Ski Conference. Conference: Mar 3–6\, 2027\, Bretton Woods\, NH\, USA. 
- Accounting and finance\nInformed Discourse: https://informeddiscourse.com
- /discover?tab=conferences&q=Bretton+Woods+Accounting+and+Finance+Ski+Conf
- erence
+ Accounting and finance\nWebsite: https://www.brettonwoodsskiconference.co
+ m/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Bretton+Wood
- s+Accounting+and+Finance+Ski+Conference
+URL:https://www.brettonwoodsskiconference.com/
 UID:bretton-woods-accounting-and-finance-ski-conference-conference@financ
  e-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270307
 SUMMARY:Bretton Woods Accounting and Finance Ski Conference
 LOCATION:Bretton Woods\, NH\, USA
 DESCRIPTION:Conference: Mar 3–6\, 2027\, Bretton Woods\, NH\, USA. Acco
- unting and finance\nInformed Discourse: https://informeddiscourse.com/dis
- cover?tab=conferences&q=Bretton+Woods+Accounting+and+Finance+Ski+Conferen
- ce
+ unting and finance\nWebsite: https://www.brettonwoodsskiconference.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/conferences/inaugural-uc-irvine-finance
- -361d33
+URL:https://sites.google.com/view/uci-finance/
 UID:uc-irvine-finance-conference-inaugural-deadline@finance-conference-tr
  acker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Deadline: UC Irvine Finance Conference (inaugural)
 LOCATION:Irvine\, CA\, USA
 DESCRIPTION:Submission deadline for UC Irvine Finance Conference (inaugur
  al). Conference: Mar 4–5\, 2027\, Irvine\, CA\, USA. Listed twice on th
- e site\, with deadlines of Nov 30 and Dec 1\, 2026\nInformed Discourse: h
- ttps://informeddiscourse.com/conferences/inaugural-uc-irvine-finance-361d
- 33
+ e site\, with deadlines of Nov 30 and Dec 1\, 2026\nWebsite: https://site
+ s.google.com/view/uci-finance/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/conferences/inaugural-uc-irvine-finance
- -361d33
+URL:https://sites.google.com/view/uci-finance/
 UID:uc-irvine-finance-conference-inaugural-conference@finance-conference-
  tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270306
 SUMMARY:UC Irvine Finance Conference (inaugural)
 LOCATION:Irvine\, CA\, USA
 DESCRIPTION:Conference: Mar 4–5\, 2027\, Irvine\, CA\, USA. Listed twic
- e on the site\, with deadlines of Nov 30 and Dec 1\, 2026\nInformed Disco
- urse: https://informeddiscourse.com/conferences/inaugural-uc-irvine-finan
- ce-361d33
+ e on the site\, with deadlines of Nov 30 and Dec 1\, 2026\nWebsite: https
+ ://sites.google.com/view/uci-finance/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=University+o
- f+Delaware+John+L.+Weinberg+Center+Corporate+Governance+Symposium
+URL:https://www.ecgi.global/events/2027-university-of-delaware-john-l-wei
+ nberg-center-corporate-governance-symposium-and-john-l
 UID:delaware-weinberg-center-corporate-governance-symposium-deadline@fina
  nce-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:Deadline: Delaware Weinberg Center Corporate Governance Symposium
 LOCATION:Newark\, DE\, USA
 DESCRIPTION:Submission deadline for Delaware Weinberg Center Corporate Go
  vernance Symposium. Conference: Mar 12\, 2027\, Newark\, DE\, USA. Corpor
- ate governance\nInformed Discourse: https://informeddiscourse.com/discove
- r?tab=conferences&q=University+of+Delaware+John+L.+Weinberg+Center+Corpor
- ate+Governance+Symposium
+ ate governance\nWebsite: https://www.ecgi.global/events/2027-university-o
+ f-delaware-john-l-weinberg-center-corporate-governance-symposium-and-john
+ -l
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=University+o
- f+Delaware+John+L.+Weinberg+Center+Corporate+Governance+Symposium
+URL:https://www.ecgi.global/events/2027-university-of-delaware-john-l-wei
+ nberg-center-corporate-governance-symposium-and-john-l
 UID:delaware-weinberg-center-corporate-governance-symposium-conference@fi
  nance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:Delaware Weinberg Center Corporate Governance Symposium
 LOCATION:Newark\, DE\, USA
 DESCRIPTION:Conference: Mar 12\, 2027\, Newark\, DE\, USA. Corporate gove
- rnance\nInformed Discourse: https://informeddiscourse.com/discover?tab=co
- nferences&q=University+of+Delaware+John+L.+Weinberg+Center+Corporate+Gove
- rnance+Symposium
+ rnance\nWebsite: https://www.ecgi.global/events/2027-university-of-delawa
+ re-john-l-weinberg-center-corporate-governance-symposium-and-john-l
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=European+Win
- ter+Finance+Summit
+URL:https://ewfs.org/
 UID:european-winter-finance-summit-deadline@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Deadline: European Winter Finance Summit
 LOCATION:Zürs\, Austria
 DESCRIPTION:Submission deadline for European Winter Finance Summit. Confe
- rence: Mar 14–17\, 2027\, Zürs\, Austria.\nInformed Discourse: https:/
- /informeddiscourse.com/discover?tab=conferences&q=European+Winter+Finance
- +Summit
+ rence: Mar 14–17\, 2027\, Zürs\, Austria.\nWebsite: https://ewfs.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=European+Win
- ter+Finance+Summit
+URL:https://ewfs.org/
 UID:european-winter-finance-summit-conference@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270318
 SUMMARY:European Winter Finance Summit
 LOCATION:Zürs\, Austria
-DESCRIPTION:Conference: Mar 14–17\, 2027\, Zürs\, Austria.\nInformed D
- iscourse: https://informeddiscourse.com/discover?tab=conferences&q=Europe
- an+Winter+Finance+Summit
+DESCRIPTION:Conference: Mar 14–17\, 2027\, Zürs\, Austria.\nWebsite: h
+ ttps://ewfs.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Midwest+Fina
- nce+Association+Annual+Meeting
+URL:https://mfa.memberclicks.net/2027-conference-paper-submission
 UID:midwest-finance-association-annual-meeting-deadline@finance-conferenc
  e-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Deadline: Midwest Finance Association Annual Meeting
 LOCATION:Chicago\, IL\, USA
 DESCRIPTION:Submission deadline for Midwest Finance Association Annual Me
- eting. Conference: Mar 18–20\, 2027\, Chicago\, IL\, USA.\nInformed Dis
- course: https://informeddiscourse.com/discover?tab=conferences&q=Midwest+
- Finance+Association+Annual+Meeting
+ eting. Conference: Mar 18–20\, 2027\, Chicago\, IL\, USA.\nWebsite: htt
+ ps://mfa.memberclicks.net/2027-conference-paper-submission
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Midwest+Fina
- nce+Association+Annual+Meeting
+URL:https://mfa.memberclicks.net/2027-conference-paper-submission
 UID:midwest-finance-association-annual-meeting-conference@finance-confere
  nce-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270321
 SUMMARY:Midwest Finance Association Annual Meeting
 LOCATION:Chicago\, IL\, USA
-DESCRIPTION:Conference: Mar 18–20\, 2027\, Chicago\, IL\, USA.\nInforme
- d Discourse: https://informeddiscourse.com/discover?tab=conferences&q=Mid
- west+Finance+Association+Annual+Meeting
+DESCRIPTION:Conference: Mar 18–20\, 2027\, Chicago\, IL\, USA.\nWebsite
+ : https://mfa.memberclicks.net/2027-conference-paper-submission
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Georgia+Tech
- -Atlanta+Fed+Household+Finance+Conference
+URL:https://www.scheller.gatech.edu/events/household-finance-conference/i
+ ndex.html
 UID:georgia-tech-atlanta-fed-household-finance-conference-deadline@financ
  e-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:Deadline: Georgia Tech-Atlanta Fed Household Finance Conference
 LOCATION:Atlanta\, GA\, USA
 DESCRIPTION:Submission deadline for Georgia Tech-Atlanta Fed Household Fi
  nance Conference. Conference: Mar 25–26\, 2027\, Atlanta\, GA\, USA. Ho
- usehold finance\nInformed Discourse: https://informeddiscourse.com/discov
- er?tab=conferences&q=Georgia+Tech-Atlanta+Fed+Household+Finance+Conferenc
- e
+ usehold finance\nWebsite: https://www.scheller.gatech.edu/events/househol
+ d-finance-conference/index.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Georgia+Tech
- -Atlanta+Fed+Household+Finance+Conference
+URL:https://www.scheller.gatech.edu/events/household-finance-conference/i
+ ndex.html
 UID:georgia-tech-atlanta-fed-household-finance-conference-conference@fina
  nce-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270327
 SUMMARY:Georgia Tech-Atlanta Fed Household Finance Conference
 LOCATION:Atlanta\, GA\, USA
 DESCRIPTION:Conference: Mar 25–26\, 2027\, Atlanta\, GA\, USA. Househol
- d finance\nInformed Discourse: https://informeddiscourse.com/discover?tab
- =conferences&q=Georgia+Tech-Atlanta+Fed+Household+Finance+Conference
+ d finance\nWebsite: https://www.scheller.gatech.edu/events/household-fina
+ nce-conference/index.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=UNC+Duke+Cor
- porate+Finance+Conference
+URL:https://conferences.fuqua.duke.edu/corpfinance/
 UID:unc-duke-corporate-finance-conference-deadline@finance-conference-tra
  cker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Deadline: UNC Duke Corporate Finance Conference
 LOCATION:Chapel Hill\, NC\, USA
 DESCRIPTION:Submission deadline for UNC Duke Corporate Finance Conference
  . Conference: Apr 2–3\, 2027\, Chapel Hill\, NC\, USA. Corporate financ
- e\nInformed Discourse: https://informeddiscourse.com/discover?tab=confere
- nces&q=UNC+Duke+Corporate+Finance+Conference
+ e\nWebsite: https://conferences.fuqua.duke.edu/corpfinance/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=UNC+Duke+Cor
- porate+Finance+Conference
+URL:https://conferences.fuqua.duke.edu/corpfinance/
 UID:unc-duke-corporate-finance-conference-conference@finance-conference-t
  racker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270404
 SUMMARY:UNC Duke Corporate Finance Conference
 LOCATION:Chapel Hill\, NC\, USA
 DESCRIPTION:Conference: Apr 2–3\, 2027\, Chapel Hill\, NC\, USA. Corpor
- ate finance\nInformed Discourse: https://informeddiscourse.com/discover?t
- ab=conferences&q=UNC+Duke+Corporate+Finance+Conference
+ ate finance\nWebsite: https://conferences.fuqua.duke.edu/corpfinance/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Florida+Stat
- e+University+Trust+Beach+Conference
+URL:https://wertheim.fsu.edu/departments/finance/events/fsu-truist-beach-
+ conference
 UID:fsu-truist-beach-conference-deadline@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Deadline: FSU Truist Beach Conference
 LOCATION:Miramar Beach\, FL\, USA
 DESCRIPTION:Submission deadline for FSU Truist Beach Conference. Conferen
- ce: Apr 9–10\, 2027\, Miramar Beach\, FL\, USA.\nInformed Discourse: ht
- tps://informeddiscourse.com/discover?tab=conferences&q=Florida+State+Univ
- ersity+Trust+Beach+Conference
+ ce: Apr 9–10\, 2027\, Miramar Beach\, FL\, USA.\nWebsite: https://werth
+ eim.fsu.edu/departments/finance/events/fsu-truist-beach-conference
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Florida+Stat
- e+University+Trust+Beach+Conference
+URL:https://wertheim.fsu.edu/departments/finance/events/fsu-truist-beach-
+ conference
 UID:fsu-truist-beach-conference-conference@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270411
 SUMMARY:FSU Truist Beach Conference
 LOCATION:Miramar Beach\, FL\, USA
-DESCRIPTION:Conference: Apr 9–10\, 2027\, Miramar Beach\, FL\, USA.\nIn
- formed Discourse: https://informeddiscourse.com/discover?tab=conferences&
- q=Florida+State+University+Trust+Beach+Conference
+DESCRIPTION:Conference: Apr 9–10\, 2027\, Miramar Beach\, FL\, USA.\nWe
+ bsite: https://wertheim.fsu.edu/departments/finance/events/fsu-truist-bea
+ ch-conference
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Swiss+Societ
- y+for+Financial+Market+Research
+URL:https://www.df.uzh.ch/en/news-events/events/2027/2027-SGF-conference.
+ html
 UID:swiss-society-for-financial-market-research-sgf-conference-deadline@f
  inance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Deadline: Swiss Society for Financial Market Research (SGF) Confe
@@ -492,209 +445,196 @@ SUMMARY:Deadline: Swiss Society for Financial Market Research (SGF) Confe
 LOCATION:Zürich\, Switzerland
 DESCRIPTION:Submission deadline for Swiss Society for Financial Market Re
  search (SGF) Conference. Conference: Apr 9\, 2027\, Zürich\, Switzerland
- .\nInformed Discourse: https://informeddiscourse.com/discover?tab=confere
- nces&q=Swiss+Society+for+Financial+Market+Research
+ .\nWebsite: https://www.df.uzh.ch/en/news-events/events/2027/2027-SGF-con
+ ference.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Swiss+Societ
- y+for+Financial+Market+Research
+URL:https://www.df.uzh.ch/en/news-events/events/2027/2027-SGF-conference.
+ html
 UID:swiss-society-for-financial-market-research-sgf-conference-conference
  @finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:Swiss Society for Financial Market Research (SGF) Conference
 LOCATION:Zürich\, Switzerland
-DESCRIPTION:Conference: Apr 9\, 2027\, Zürich\, Switzerland.\nInformed D
- iscourse: https://informeddiscourse.com/discover?tab=conferences&q=Swiss+
- Society+for+Financial+Market+Research
+DESCRIPTION:Conference: Apr 9\, 2027\, Zürich\, Switzerland.\nWebsite: h
+ ttps://www.df.uzh.ch/en/news-events/events/2027/2027-SGF-conference.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Spring+Finan
- ce+Workshop
+URL:https://www.uni.lu/fdef-en/events/spring-finance-workshop-6th-edition
+ /
 UID:spring-finance-workshop-deadline@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Deadline: Spring Finance Workshop
 LOCATION:Ischgl\, Austria
 DESCRIPTION:Submission deadline for Spring Finance Workshop. Conference: 
- Apr 11–13\, 2027\, Ischgl\, Austria.\nInformed Discourse: https://infor
- meddiscourse.com/discover?tab=conferences&q=Spring+Finance+Workshop
+ Apr 11–13\, 2027\, Ischgl\, Austria.\nWebsite: https://www.uni.lu/fdef-
+ en/events/spring-finance-workshop-6th-edition/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Spring+Finan
- ce+Workshop
+URL:https://www.uni.lu/fdef-en/events/spring-finance-workshop-6th-edition
+ /
 UID:spring-finance-workshop-conference@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270414
 SUMMARY:Spring Finance Workshop
 LOCATION:Ischgl\, Austria
-DESCRIPTION:Conference: Apr 11–13\, 2027\, Ischgl\, Austria.\nInformed 
- Discourse: https://informeddiscourse.com/discover?tab=conferences&q=Sprin
- g+Finance+Workshop
+DESCRIPTION:Conference: Apr 11–13\, 2027\, Ischgl\, Austria.\nWebsite: 
+ https://www.uni.lu/fdef-en/events/spring-finance-workshop-6th-edition/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Adam+Smith+W
- orkshop
+URL:https://www.eventbrite.com/e/adam-smith-conference-2027-call-for-pape
+ rs-tickets-2002059543990?aff=oddtdtcreator&keep_tld=true
 UID:adam-smith-workshop-deadline@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Deadline: Adam Smith Workshop
 LOCATION:London\, UK
 DESCRIPTION:Submission deadline for Adam Smith Workshop. Conference: Apr 
- 15–16\, 2027\, London\, UK.\nInformed Discourse: https://informeddiscou
- rse.com/discover?tab=conferences&q=Adam+Smith+Workshop
+ 15–16\, 2027\, London\, UK.\nWebsite: https://www.eventbrite.com/e/adam
+ -smith-conference-2027-call-for-papers-tickets-2002059543990?aff=oddtdtcr
+ eator&keep_tld=true
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Adam+Smith+W
- orkshop
+URL:https://www.eventbrite.com/e/adam-smith-conference-2027-call-for-pape
+ rs-tickets-2002059543990?aff=oddtdtcreator&keep_tld=true
 UID:adam-smith-workshop-conference@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270417
 SUMMARY:Adam Smith Workshop
 LOCATION:London\, UK
-DESCRIPTION:Conference: Apr 15–16\, 2027\, London\, UK.\nInformed Disco
- urse: https://informeddiscourse.com/discover?tab=conferences&q=Adam+Smith
- +Workshop
+DESCRIPTION:Conference: Apr 15–16\, 2027\, London\, UK.\nWebsite: https
+ ://www.eventbrite.com/e/adam-smith-conference-2027-call-for-papers-ticket
+ s-2002059543990?aff=oddtdtcreator&keep_tld=true
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Northern+Fin
- ance+Workshop
+URL:https://tally.so/r/jelZW6
 UID:northern-finance-workshop-deadline@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Deadline: Northern Finance Workshop
 LOCATION:Banff\, AB\, Canada
 DESCRIPTION:Submission deadline for Northern Finance Workshop. Conference
- : Apr 15–17\, 2027\, Banff\, AB\, Canada.\nInformed Discourse: https://
- informeddiscourse.com/discover?tab=conferences&q=Northern+Finance+Worksho
- p
+ : Apr 15–17\, 2027\, Banff\, AB\, Canada.\nWebsite: https://tally.so/r/
+ jelZW6
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Northern+Fin
- ance+Workshop
+URL:https://tally.so/r/jelZW6
 UID:northern-finance-workshop-conference@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270418
 SUMMARY:Northern Finance Workshop
 LOCATION:Banff\, AB\, Canada
-DESCRIPTION:Conference: Apr 15–17\, 2027\, Banff\, AB\, Canada.\nInform
- ed Discourse: https://informeddiscourse.com/discover?tab=conferences&q=No
- rthern+Finance+Workshop
+DESCRIPTION:Conference: Apr 15–17\, 2027\, Banff\, AB\, Canada.\nWebsit
+ e: https://tally.so/r/jelZW6
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Annual+Corpo
- rate+Governance+Academic+Conference+at+Drexel+University
+URL:https://www.lebow.drexel.edu/event/2026/08/19/raj-kamla-gupta-governa
+ nce-institute-drexel-university-2027-academic-conference
 UID:drexel-corporate-governance-academic-conference-deadline@finance-conf
  erence-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Deadline: Drexel Corporate Governance Academic Conference
 LOCATION:Philadelphia\, PA\, USA
 DESCRIPTION:Submission deadline for Drexel Corporate Governance Academic 
  Conference. Conference: Apr 16\, 2027\, Philadelphia\, PA\, USA. Corporat
- e governance\nInformed Discourse: https://informeddiscourse.com/discover?
- tab=conferences&q=Annual+Corporate+Governance+Academic+Conference+at+Drex
- el+University
+ e governance\nWebsite: https://www.lebow.drexel.edu/event/2026/08/19/raj-
+ kamla-gupta-governance-institute-drexel-university-2027-academic-conferen
+ ce
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Annual+Corpo
- rate+Governance+Academic+Conference+at+Drexel+University
+URL:https://www.lebow.drexel.edu/event/2026/08/19/raj-kamla-gupta-governa
+ nce-institute-drexel-university-2027-academic-conference
 UID:drexel-corporate-governance-academic-conference-conference@finance-co
  nference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Drexel Corporate Governance Academic Conference
 LOCATION:Philadelphia\, PA\, USA
 DESCRIPTION:Conference: Apr 16\, 2027\, Philadelphia\, PA\, USA. Corporat
- e governance\nInformed Discourse: https://informeddiscourse.com/discover?
- tab=conferences&q=Annual+Corporate+Governance+Academic+Conference+at+Drex
- el+University
+ e governance\nWebsite: https://www.lebow.drexel.edu/event/2026/08/19/raj-
+ kamla-gupta-governance-institute-drexel-university-2027-academic-conferen
+ ce
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=University+o
- f+Kentucky+Finance+Conference
+URL:https://gatton.uky.edu/financeconference
 UID:university-of-kentucky-finance-conference-deadline@finance-conference
  -tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:Deadline: University of Kentucky Finance Conference
 LOCATION:Lexington\, KY\, USA
 DESCRIPTION:Submission deadline for University of Kentucky Finance Confer
- ence. Conference: Apr 22–24\, 2027\, Lexington\, KY\, USA.\nInformed Di
- scourse: https://informeddiscourse.com/discover?tab=conferences&q=Univers
- ity+of+Kentucky+Finance+Conference
+ ence. Conference: Apr 22–24\, 2027\, Lexington\, KY\, USA.\nWebsite: ht
+ tps://gatton.uky.edu/financeconference
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=University+o
- f+Kentucky+Finance+Conference
+URL:https://gatton.uky.edu/financeconference
 UID:university-of-kentucky-finance-conference-conference@finance-conferen
  ce-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270425
 SUMMARY:University of Kentucky Finance Conference
 LOCATION:Lexington\, KY\, USA
-DESCRIPTION:Conference: Apr 22–24\, 2027\, Lexington\, KY\, USA.\nInfor
- med Discourse: https://informeddiscourse.com/discover?tab=conferences&q=U
- niversity+of+Kentucky+Finance+Conference
+DESCRIPTION:Conference: Apr 22–24\, 2027\, Lexington\, KY\, USA.\nWebsi
+ te: https://gatton.uky.edu/financeconference
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/conferences/northeastern-finance-confer
- ence--zwpmjs
+URL:https://damore-mckim.northeastern.edu/finance-conference/
 UID:northeastern-finance-conference-deadline@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Deadline: Northeastern Finance Conference
 LOCATION:Boston\, MA\, USA
 DESCRIPTION:Submission deadline for Northeastern Finance Conference. Conf
- erence: May 5–7\, 2027\, Boston\, MA\, USA.\nInformed Discourse: https:
- //informeddiscourse.com/conferences/northeastern-finance-conference--zwpm
- js
+ erence: May 5–7\, 2027\, Boston\, MA\, USA.\nWebsite: https://damore-mc
+ kim.northeastern.edu/finance-conference/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/conferences/northeastern-finance-confer
- ence--zwpmjs
+URL:https://damore-mckim.northeastern.edu/finance-conference/
 UID:northeastern-finance-conference-conference@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270508
 SUMMARY:Northeastern Finance Conference
 LOCATION:Boston\, MA\, USA
-DESCRIPTION:Conference: May 5–7\, 2027\, Boston\, MA\, USA.\nInformed D
- iscourse: https://informeddiscourse.com/conferences/northeastern-finance-
- conference--zwpmjs
+DESCRIPTION:Conference: May 5–7\, 2027\, Boston\, MA\, USA.\nWebsite: h
+ ttps://damore-mckim.northeastern.edu/finance-conference/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=University+o
- f+Toronto+Asset+Pricing+and+Investments+Workshop
+URL:https://www.rotman.utoronto.ca/faculty-and-research/research-centres/
+ finhub/university-of-toronto-asset-pricing-and-investments-workshop-2027
 UID:university-of-toronto-asset-pricing-and-investments-workshop-deadline
  @finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Deadline: University of Toronto Asset Pricing and Investments Wor
@@ -702,211 +642,200 @@ SUMMARY:Deadline: University of Toronto Asset Pricing and Investments Wor
 LOCATION:Toronto\, ON\, Canada
 DESCRIPTION:Submission deadline for University of Toronto Asset Pricing a
  nd Investments Workshop. Conference: May 8\, 2027\, Toronto\, ON\, Canada
- . Asset pricing\nInformed Discourse: https://informeddiscourse.com/discov
- er?tab=conferences&q=University+of+Toronto+Asset+Pricing+and+Investments+
- Workshop
+ . Asset pricing\nWebsite: https://www.rotman.utoronto.ca/faculty-and-rese
+ arch/research-centres/finhub/university-of-toronto-asset-pricing-and-inve
+ stments-workshop-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=University+o
- f+Toronto+Asset+Pricing+and+Investments+Workshop
+URL:https://www.rotman.utoronto.ca/faculty-and-research/research-centres/
+ finhub/university-of-toronto-asset-pricing-and-investments-workshop-2027
 UID:university-of-toronto-asset-pricing-and-investments-workshop-conferen
  ce@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:University of Toronto Asset Pricing and Investments Workshop
 LOCATION:Toronto\, ON\, Canada
 DESCRIPTION:Conference: May 8\, 2027\, Toronto\, ON\, Canada. Asset prici
- ng\nInformed Discourse: https://informeddiscourse.com/discover?tab=confer
- ences&q=University+of+Toronto+Asset+Pricing+and+Investments+Workshop
+ ng\nWebsite: https://www.rotman.utoronto.ca/faculty-and-research/research
+ -centres/finhub/university-of-toronto-asset-pricing-and-investments-works
+ hop-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=SFS+Cavalcad
- e
+URL:https://sfs.org/sfs-cavalcade-north-america-2027/
 UID:sfs-cavalcade-north-america-deadline@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: SFS Cavalcade North America
 LOCATION:Notre Dame\, IN\, USA
 DESCRIPTION:Submission deadline for SFS Cavalcade North America. Conferen
- ce: May 18–21\, 2027\, Notre Dame\, IN\, USA.\nInformed Discourse: http
- s://informeddiscourse.com/discover?tab=conferences&q=SFS+Cavalcade
+ ce: May 18–21\, 2027\, Notre Dame\, IN\, USA.\nWebsite: https://sfs.org
+ /sfs-cavalcade-north-america-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=SFS+Cavalcad
- e
+URL:https://sfs.org/sfs-cavalcade-north-america-2027/
 UID:sfs-cavalcade-north-america-conference@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270522
 SUMMARY:SFS Cavalcade North America
 LOCATION:Notre Dame\, IN\, USA
-DESCRIPTION:Conference: May 18–21\, 2027\, Notre Dame\, IN\, USA.\nInfo
- rmed Discourse: https://informeddiscourse.com/discover?tab=conferences&q=
- SFS+Cavalcade
+DESCRIPTION:Conference: May 18–21\, 2027\, Notre Dame\, IN\, USA.\nWebs
+ ite: https://sfs.org/sfs-cavalcade-north-america-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=3rd+HKU+Next
- -Gen+Finance+PhD+Workshop
+URL:https://hkujcesgri.hku.hk/3rd-hku-next-gen-finance-phd-workshop/?utm_
+ medium=referral&utm_source=informed_discourse&utm_campaign=event_phdworks
+ hop_2027
 UID:hku-next-gen-finance-phd-workshop-3rd-deadline@finance-conference-tra
  cker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline: HKU Next-Gen Finance PhD Workshop (3rd)
 LOCATION:Hong Kong
 DESCRIPTION:Submission deadline for HKU Next-Gen Finance PhD Workshop (3r
- d). Conference: May 19–21\, 2027\, Hong Kong. For PhD students\nInforme
- d Discourse: https://informeddiscourse.com/discover?tab=conferences&q=3rd
- +HKU+Next-Gen+Finance+PhD+Workshop
+ d). Conference: May 19–21\, 2027\, Hong Kong. For PhD students\nWebsite
+ : https://hkujcesgri.hku.hk/3rd-hku-next-gen-finance-phd-workshop/?utm_me
+ dium=referral&utm_source=informed_discourse&utm_campaign=event_phdworksho
+ p_2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=3rd+HKU+Next
- -Gen+Finance+PhD+Workshop
+URL:https://hkujcesgri.hku.hk/3rd-hku-next-gen-finance-phd-workshop/?utm_
+ medium=referral&utm_source=informed_discourse&utm_campaign=event_phdworks
+ hop_2027
 UID:hku-next-gen-finance-phd-workshop-3rd-conference@finance-conference-t
  racker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270522
 SUMMARY:HKU Next-Gen Finance PhD Workshop (3rd)
 LOCATION:Hong Kong
 DESCRIPTION:Conference: May 19–21\, 2027\, Hong Kong. For PhD students\
- nInformed Discourse: https://informeddiscourse.com/discover?tab=conferenc
- es&q=3rd+HKU+Next-Gen+Finance+PhD+Workshop
+ nWebsite: https://hkujcesgri.hku.hk/3rd-hku-next-gen-finance-phd-workshop
+ /?utm_medium=referral&utm_source=informed_discourse&utm_campaign=event_ph
+ dworkshop_2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=2nd+Finance+
- in+the+Digital+Age+%28FiDA%29+Workshop
+URL:https://haskayne.ucalgary.ca/fida-workshop2027
 UID:finance-in-the-digital-age-fida-workshop-2nd-deadline@finance-confere
  nce-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Deadline: Finance in the Digital Age (FiDA) Workshop (2nd)
 LOCATION:Calgary\, AB\, Canada
 DESCRIPTION:Submission deadline for Finance in the Digital Age (FiDA) Wor
- kshop (2nd). Conference: May 20–21\, 2027\, Calgary\, AB\, Canada.\nInf
- ormed Discourse: https://informeddiscourse.com/discover?tab=conferences&q
- =2nd+Finance+in+the+Digital+Age+%28FiDA%29+Workshop
+ kshop (2nd). Conference: May 20–21\, 2027\, Calgary\, AB\, Canada.\nWeb
+ site: https://haskayne.ucalgary.ca/fida-workshop2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=2nd+Finance+
- in+the+Digital+Age+%28FiDA%29+Workshop
+URL:https://haskayne.ucalgary.ca/fida-workshop2027
 UID:finance-in-the-digital-age-fida-workshop-2nd-conference@finance-confe
  rence-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270522
 SUMMARY:Finance in the Digital Age (FiDA) Workshop (2nd)
 LOCATION:Calgary\, AB\, Canada
-DESCRIPTION:Conference: May 20–21\, 2027\, Calgary\, AB\, Canada.\nInfo
- rmed Discourse: https://informeddiscourse.com/discover?tab=conferences&q=
- 2nd+Finance+in+the+Digital+Age+%28FiDA%29+Workshop
+DESCRIPTION:Conference: May 20–21\, 2027\, Calgary\, AB\, Canada.\nWebs
+ ite: https://haskayne.ucalgary.ca/fida-workshop2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Four+Corners
- +Academic+Meeting
+URL:https://forms.gle/YuhqCEhpBHZuoaFV9
 UID:four-corners-academic-meeting-deadline@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Deadline: Four Corners Academic Meeting
 LOCATION:Chicago\, IL\, USA
 DESCRIPTION:Submission deadline for Four Corners Academic Meeting. Confer
- ence: May 21\, 2027\, Chicago\, IL\, USA.\nInformed Discourse: https://in
- formeddiscourse.com/discover?tab=conferences&q=Four+Corners+Academic+Meet
- ing
+ ence: May 21\, 2027\, Chicago\, IL\, USA.\nWebsite: https://forms.gle/Yuh
+ qCEhpBHZuoaFV9
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Four+Corners
- +Academic+Meeting
+URL:https://forms.gle/YuhqCEhpBHZuoaFV9
 UID:four-corners-academic-meeting-conference@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
 SUMMARY:Four Corners Academic Meeting
 LOCATION:Chicago\, IL\, USA
-DESCRIPTION:Conference: May 21\, 2027\, Chicago\, IL\, USA.\nInformed Dis
- course: https://informeddiscourse.com/discover?tab=conferences&q=Four+Cor
- ners+Academic+Meeting
+DESCRIPTION:Conference: May 21\, 2027\, Chicago\, IL\, USA.\nWebsite: htt
+ ps://forms.gle/YuhqCEhpBHZuoaFV9
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=SAIF+Annual+
- Research+Conference
+URL:https://editorialexpress.com/cgi-bin/conference/conference.cgi?action
+ =login&db_name=SAIFConf2027
 UID:saif-annual-research-conference-deadline@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Deadline: SAIF Annual Research Conference
 LOCATION:Shanghai\, China
 DESCRIPTION:Submission deadline for SAIF Annual Research Conference. Conf
- erence: May 21–22\, 2027\, Shanghai\, China.\nInformed Discourse: https
- ://informeddiscourse.com/discover?tab=conferences&q=SAIF+Annual+Research+
- Conference
+ erence: May 21–22\, 2027\, Shanghai\, China.\nWebsite: https://editoria
+ lexpress.com/cgi-bin/conference/conference.cgi?action=login&db_name=SAIFC
+ onf2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=SAIF+Annual+
- Research+Conference
+URL:https://editorialexpress.com/cgi-bin/conference/conference.cgi?action
+ =login&db_name=SAIFConf2027
 UID:saif-annual-research-conference-conference@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270523
 SUMMARY:SAIF Annual Research Conference
 LOCATION:Shanghai\, China
-DESCRIPTION:Conference: May 21–22\, 2027\, Shanghai\, China.\nInformed 
- Discourse: https://informeddiscourse.com/discover?tab=conferences&q=SAIF+
- Annual+Research+Conference
+DESCRIPTION:Conference: May 21–22\, 2027\, Shanghai\, China.\nWebsite: 
+ https://editorialexpress.com/cgi-bin/conference/conference.cgi?action=log
+ in&db_name=SAIFConf2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Future+of+Fi
- nancial+Information+Conference
+URL:https://futfin.info/conference/
 UID:future-of-financial-information-conference-deadline@finance-conferenc
  e-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Future of Financial Information Conference
 LOCATION:State College\, PA\, USA
 DESCRIPTION:Submission deadline for Future of Financial Information Confe
- rence. Conference: May 24–25\, 2027\, State College\, PA\, USA.\nInform
- ed Discourse: https://informeddiscourse.com/discover?tab=conferences&q=Fu
- ture+of+Financial+Information+Conference
+ rence. Conference: May 24–25\, 2027\, State College\, PA\, USA.\nWebsit
+ e: https://futfin.info/conference/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Future+of+Fi
- nancial+Information+Conference
+URL:https://futfin.info/conference/
 UID:future-of-financial-information-conference-conference@finance-confere
  nce-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270526
 SUMMARY:Future of Financial Information Conference
 LOCATION:State College\, PA\, USA
-DESCRIPTION:Conference: May 24–25\, 2027\, State College\, PA\, USA.\nI
- nformed Discourse: https://informeddiscourse.com/discover?tab=conferences
- &q=Future+of+Financial+Information+Conference
+DESCRIPTION:Conference: May 24–25\, 2027\, State College\, PA\, USA.\nW
+ ebsite: https://futfin.info/conference/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=2027+Boulder
- +Summer+Conference+on+Consumer+Financial+Decision+Making
+URL:https://leeds.qualtrics.com/jfe/form/SV_e3wXVWvcV91dn6e
 UID:boulder-summer-conference-on-consumer-financial-decision-making-deadl
  ine@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Deadline: Boulder Summer Conference on Consumer Financial Decisio
@@ -914,239 +843,219 @@ SUMMARY:Deadline: Boulder Summer Conference on Consumer Financial Decisio
 LOCATION:Boulder\, CO\, USA
 DESCRIPTION:Submission deadline for Boulder Summer Conference on Consumer
   Financial Decision Making. Conference: May 26–28\, 2027\, Boulder\, CO
- \, USA. Household finance\nInformed Discourse: https://informeddiscourse.
- com/discover?tab=conferences&q=2027+Boulder+Summer+Conference+on+Consumer
- +Financial+Decision+Making
+ \, USA. Household finance\nWebsite: https://leeds.qualtrics.com/jfe/form/
+ SV_e3wXVWvcV91dn6e
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=2027+Boulder
- +Summer+Conference+on+Consumer+Financial+Decision+Making
+URL:https://leeds.qualtrics.com/jfe/form/SV_e3wXVWvcV91dn6e
 UID:boulder-summer-conference-on-consumer-financial-decision-making-confe
  rence@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270529
 SUMMARY:Boulder Summer Conference on Consumer Financial Decision Making
 LOCATION:Boulder\, CO\, USA
 DESCRIPTION:Conference: May 26–28\, 2027\, Boulder\, CO\, USA. Househol
- d finance\nInformed Discourse: https://informeddiscourse.com/discover?tab
- =conferences&q=2027+Boulder+Summer+Conference+on+Consumer+Financial+Decis
- ion+Making
+ d finance\nWebsite: https://leeds.qualtrics.com/jfe/form/SV_e3wXVWvcV91dn
+ 6e
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Financial+In
- termediation+Research+Society+%28FIRS%29
+URL:https://firsociety.org/conference/
 UID:firs-conference-deadline@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:Deadline: FIRS Conference
 LOCATION:Glasgow\, UK
 DESCRIPTION:Submission deadline for FIRS Conference. Conference: Jun 3–
- 5\, 2027\, Glasgow\, UK. Financial intermediation\nInformed Discourse: ht
- tps://informeddiscourse.com/discover?tab=conferences&q=Financial+Intermed
- iation+Research+Society+%28FIRS%29
+ 5\, 2027\, Glasgow\, UK. Financial intermediation\nWebsite: https://firso
+ ciety.org/conference/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Financial+In
- termediation+Research+Society+%28FIRS%29
+URL:https://firsociety.org/conference/
 UID:firs-conference-conference@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270606
 SUMMARY:FIRS Conference
 LOCATION:Glasgow\, UK
 DESCRIPTION:Conference: Jun 3–5\, 2027\, Glasgow\, UK. Financial interm
- ediation\nInformed Discourse: https://informeddiscourse.com/discover?tab=
- conferences&q=Financial+Intermediation+Research+Society+%28FIRS%29
+ ediation\nWebsite: https://firsociety.org/conference/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Edinburgh+Co
- rporate+Finance+Conference
+URL:https://ecfc.business-school.ed.ac.uk/call-for-papers
 UID:edinburgh-corporate-finance-conference-deadline@finance-conference-tr
  acker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Deadline: Edinburgh Corporate Finance Conference
 LOCATION:Edinburgh\, UK
 DESCRIPTION:Submission deadline for Edinburgh Corporate Finance Conferenc
- e. Conference: Jun 7–8\, 2027\, Edinburgh\, UK. Corporate finance\nInfo
- rmed Discourse: https://informeddiscourse.com/discover?tab=conferences&q=
- Edinburgh+Corporate+Finance+Conference
+ e. Conference: Jun 7–8\, 2027\, Edinburgh\, UK. Corporate finance\nWebs
+ ite: https://ecfc.business-school.ed.ac.uk/call-for-papers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Edinburgh+Co
- rporate+Finance+Conference
+URL:https://ecfc.business-school.ed.ac.uk/call-for-papers
 UID:edinburgh-corporate-finance-conference-conference@finance-conference-
  tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270609
 SUMMARY:Edinburgh Corporate Finance Conference
 LOCATION:Edinburgh\, UK
 DESCRIPTION:Conference: Jun 7–8\, 2027\, Edinburgh\, UK. Corporate fina
- nce\nInformed Discourse: https://informeddiscourse.com/discover?tab=confe
- rences&q=Edinburgh+Corporate+Finance+Conference
+ nce\nWebsite: https://ecfc.business-school.ed.ac.uk/call-for-papers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Global+Corpo
- rate+Governance+Colloquium+%28GCGC%29
+URL:https://gcgc.submittable.com/submit/359827/gcgc-new-haven-2027?mc_cid
+ =3909f8bfb3&mc_eid=f2da125e99
 UID:global-corporate-governance-colloquium-gcgc-deadline@finance-conferen
  ce-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Deadline: Global Corporate Governance Colloquium (GCGC)
 LOCATION:New Haven\, CT\, USA
 DESCRIPTION:Submission deadline for Global Corporate Governance Colloquiu
  m (GCGC). Conference: Jun 11–12\, 2027\, New Haven\, CT\, USA. Corporat
- e governance\nInformed Discourse: https://informeddiscourse.com/discover?
- tab=conferences&q=Global+Corporate+Governance+Colloquium+%28GCGC%29
+ e governance\nWebsite: https://gcgc.submittable.com/submit/359827/gcgc-ne
+ w-haven-2027?mc_cid=3909f8bfb3&mc_eid=f2da125e99
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Global+Corpo
- rate+Governance+Colloquium+%28GCGC%29
+URL:https://gcgc.submittable.com/submit/359827/gcgc-new-haven-2027?mc_cid
+ =3909f8bfb3&mc_eid=f2da125e99
 UID:global-corporate-governance-colloquium-gcgc-conference@finance-confer
  ence-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270613
 SUMMARY:Global Corporate Governance Colloquium (GCGC)
 LOCATION:New Haven\, CT\, USA
 DESCRIPTION:Conference: Jun 11–12\, 2027\, New Haven\, CT\, USA. Corpor
- ate governance\nInformed Discourse: https://informeddiscourse.com/discove
- r?tab=conferences&q=Global+Corporate+Governance+Colloquium+%28GCGC%29
+ ate governance\nWebsite: https://gcgc.submittable.com/submit/359827/gcgc-
+ new-haven-2027?mc_cid=3909f8bfb3&mc_eid=f2da125e99
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Bayes+Asset+
- Management+Conference
+URL:https://www.citystgeorges.ac.uk/news-and-events/events/2027/june/baye
+ s-asset-management-conference-2027
 UID:bayes-asset-management-conference-deadline@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Deadline: Bayes Asset Management Conference
 LOCATION:London\, UK
 DESCRIPTION:Submission deadline for Bayes Asset Management Conference. Co
- nference: Jun 16\, 2027\, London\, UK. Asset management\nInformed Discour
- se: https://informeddiscourse.com/discover?tab=conferences&q=Bayes+Asset+
- Management+Conference
+ nference: Jun 16\, 2027\, London\, UK. Asset management\nWebsite: https:/
+ /www.citystgeorges.ac.uk/news-and-events/events/2027/june/bayes-asset-man
+ agement-conference-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Bayes+Asset+
- Management+Conference
+URL:https://www.citystgeorges.ac.uk/news-and-events/events/2027/june/baye
+ s-asset-management-conference-2027
 UID:bayes-asset-management-conference-conference@finance-conference-track
  er
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:Bayes Asset Management Conference
 LOCATION:London\, UK
-DESCRIPTION:Conference: Jun 16\, 2027\, London\, UK. Asset management\nIn
- formed Discourse: https://informeddiscourse.com/discover?tab=conferences&
- q=Bayes+Asset+Management+Conference
+DESCRIPTION:Conference: Jun 16\, 2027\, London\, UK. Asset management\nWe
+ bsite: https://www.citystgeorges.ac.uk/news-and-events/events/2027/june/b
+ ayes-asset-management-conference-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Arctic+Finan
- ce+Conference
+URL:http://www.conftool.org/arctic-finance-2027
 UID:arctic-finance-conference-deadline@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Deadline: Arctic Finance Conference
 LOCATION:Svolvær\, Norway
 DESCRIPTION:Submission deadline for Arctic Finance Conference. Conference
- : Jun 24–27\, 2027\, Svolvær\, Norway.\nInformed Discourse: https://in
- formeddiscourse.com/discover?tab=conferences&q=Arctic+Finance+Conference
+ : Jun 24–27\, 2027\, Svolvær\, Norway.\nWebsite: http://www.conftool.o
+ rg/arctic-finance-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Arctic+Finan
- ce+Conference
+URL:http://www.conftool.org/arctic-finance-2027
 UID:arctic-finance-conference-conference@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270628
 SUMMARY:Arctic Finance Conference
 LOCATION:Svolvær\, Norway
-DESCRIPTION:Conference: Jun 24–27\, 2027\, Svolvær\, Norway.\nInformed
-  Discourse: https://informeddiscourse.com/discover?tab=conferences&q=Arct
- ic+Finance+Conference
+DESCRIPTION:Conference: Jun 24–27\, 2027\, Svolvær\, Norway.\nWebsite:
+  http://www.conftool.org/arctic-finance-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=The+39th+Asi
- an+Finance+Association+Annual+Conference
+URL:https://asianfa2027.ifa.or.id/
 UID:asian-finance-association-annual-conference-39th-deadline@finance-con
  ference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: Asian Finance Association Annual Conference (39th)
 LOCATION:Yogyakarta\, Indonesia
 DESCRIPTION:Submission deadline for Asian Finance Association Annual Conf
  erence (39th). Conference: Jun 24–26\, 2027\, Yogyakarta\, Indonesia.\n
- Informed Discourse: https://informeddiscourse.com/discover?tab=conference
- s&q=The+39th+Asian+Finance+Association+Annual+Conference
+ Website: https://asianfa2027.ifa.or.id/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=The+39th+Asi
- an+Finance+Association+Annual+Conference
+URL:https://asianfa2027.ifa.or.id/
 UID:asian-finance-association-annual-conference-39th-conference@finance-c
  onference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270627
 SUMMARY:Asian Finance Association Annual Conference (39th)
 LOCATION:Yogyakarta\, Indonesia
-DESCRIPTION:Conference: Jun 24–26\, 2027\, Yogyakarta\, Indonesia.\nInf
- ormed Discourse: https://informeddiscourse.com/discover?tab=conferences&q
- =The+39th+Asian+Finance+Association+Annual+Conference
+DESCRIPTION:Conference: Jun 24–26\, 2027\, Yogyakarta\, Indonesia.\nWeb
+ site: https://asianfa2027.ifa.or.id/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=WFA+Meeting
+URL:https://westernfinance.org/conference/
 UID:wfa-annual-meeting-deadline@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:Deadline: WFA Annual Meeting
 LOCATION:Indian Wells\, CA\, USA
 DESCRIPTION:Submission deadline for WFA Annual Meeting. Conference: Jun 2
- 7–30\, 2027\, Indian Wells\, CA\, USA.\nInformed Discourse: https://inf
- ormeddiscourse.com/discover?tab=conferences&q=WFA+Meeting
+ 7–30\, 2027\, Indian Wells\, CA\, USA.\nWebsite: https://westernfinance
+ .org/conference/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=WFA+Meeting
+URL:https://westernfinance.org/conference/
 UID:wfa-annual-meeting-conference@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270701
 SUMMARY:WFA Annual Meeting
 LOCATION:Indian Wells\, CA\, USA
-DESCRIPTION:Conference: Jun 27–30\, 2027\, Indian Wells\, CA\, USA.\nIn
- formed Discourse: https://informeddiscourse.com/discover?tab=conferences&
- q=WFA+Meeting
+DESCRIPTION:Conference: Jun 27–30\, 2027\, Indian Wells\, CA\, USA.\nWe
+ bsite: https://westernfinance.org/conference/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=CUHK-RAPS-RC
- FS+Conference+on+Asset+Pricing+and+Corporate+Finance
+URL:https://cloud.itsc.cuhk.edu.hk/webform/view.php?id=13734007
 UID:cuhk-raps-rcfs-conference-on-asset-pricing-and-corporate-finance-dead
  line@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:Deadline: CUHK-RAPS-RCFS Conference on Asset Pricing and Corporat
@@ -1154,120 +1063,106 @@ SUMMARY:Deadline: CUHK-RAPS-RCFS Conference on Asset Pricing and Corporat
 LOCATION:Hong Kong
 DESCRIPTION:Submission deadline for CUHK-RAPS-RCFS Conference on Asset Pr
  icing and Corporate Finance. Conference: Dec 13–15\, 2026\, Hong Kong. 
- Already held\nInformed Discourse: https://informeddiscourse.com/discover?
- tab=conferences&q=CUHK-RAPS-RCFS+Conference+on+Asset+Pricing+and+Corporat
- e+Finance
+ Already held\nWebsite: https://cloud.itsc.cuhk.edu.hk/webform/view.php?id
+ =13734007
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=CUHK-RAPS-RC
- FS+Conference+on+Asset+Pricing+and+Corporate+Finance
+URL:https://cloud.itsc.cuhk.edu.hk/webform/view.php?id=13734007
 UID:cuhk-raps-rcfs-conference-on-asset-pricing-and-corporate-finance-conf
  erence@finance-conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261216
 SUMMARY:CUHK-RAPS-RCFS Conference on Asset Pricing and Corporate Finance
 LOCATION:Hong Kong
-DESCRIPTION:Conference: Dec 13–15\, 2026\, Hong Kong. Already held\nInf
- ormed Discourse: https://informeddiscourse.com/discover?tab=conferences&q
- =CUHK-RAPS-RCFS+Conference+on+Asset+Pricing+and+Corporate+Finance
+DESCRIPTION:Conference: Dec 13–15\, 2026\, Hong Kong. Already held\nWeb
+ site: https://cloud.itsc.cuhk.edu.hk/webform/view.php?id=13734007
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Annual+Meeti
- ng+of+the+Financial+Research+Association+%28FRA%29
+URL:https://fraconference.com
 UID:financial-research-association-fra-annual-meeting-deadline@finance-co
  nference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:Deadline: Financial Research Association (FRA) Annual Meeting
 LOCATION:Las Vegas\, NV\, USA
 DESCRIPTION:Submission deadline for Financial Research Association (FRA) 
  Annual Meeting. Conference: Dec 5–6\, 2026\, Las Vegas\, NV\, USA. Alre
- ady held\nInformed Discourse: https://informeddiscourse.com/discover?tab=
- conferences&q=Annual+Meeting+of+the+Financial+Research+Association+%28FRA
- %29
+ ady held\nWebsite: https://fraconference.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Annual+Meeti
- ng+of+the+Financial+Research+Association+%28FRA%29
+URL:https://fraconference.com
 UID:financial-research-association-fra-annual-meeting-conference@finance-
  conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:Financial Research Association (FRA) Annual Meeting
 LOCATION:Las Vegas\, NV\, USA
 DESCRIPTION:Conference: Dec 5–6\, 2026\, Las Vegas\, NV\, USA. Already 
- held\nInformed Discourse: https://informeddiscourse.com/discover?tab=conf
- erences&q=Annual+Meeting+of+the+Financial+Research+Association+%28FRA%29
+ held\nWebsite: https://fraconference.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Stern%2FSalo
- mon+Microstructure+Conference
+URL:https://pages.stern.nyu.edu/~jhasbrou/SternMicroMtg/SternMicroMtg2026
+ /stern_microstructure_meeting2026.html
 UID:stern-salomon-microstructure-conference-deadline@finance-conference-t
  racker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20261005
 DTEND;VALUE=DATE:20261006
 SUMMARY:Deadline: Stern/Salomon Microstructure Conference
 LOCATION:New York\, NY\, USA
 DESCRIPTION:Submission deadline for Stern/Salomon Microstructure Conferen
  ce. Conference: Dec 4\, 2026\, New York\, NY\, USA. Microstructure\; alre
- ady held\nInformed Discourse: https://informeddiscourse.com/discover?tab=
- conferences&q=Stern%2FSalomon+Microstructure+Conference
+ ady held\nWebsite: https://pages.stern.nyu.edu/~jhasbrou/SternMicroMtg/St
+ ernMicroMtg2026/stern_microstructure_meeting2026.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Stern%2FSalo
- mon+Microstructure+Conference
+URL:https://pages.stern.nyu.edu/~jhasbrou/SternMicroMtg/SternMicroMtg2026
+ /stern_microstructure_meeting2026.html
 UID:stern-salomon-microstructure-conference-conference@finance-conference
  -tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Stern/Salomon Microstructure Conference
 LOCATION:New York\, NY\, USA
 DESCRIPTION:Conference: Dec 4\, 2026\, New York\, NY\, USA. Microstructur
- e\; already held\nInformed Discourse: https://informeddiscourse.com/disco
- ver?tab=conferences&q=Stern%2FSalomon+Microstructure+Conference
+ e\; already held\nWebsite: https://pages.stern.nyu.edu/~jhasbrou/SternMic
+ roMtg/SternMicroMtg2026/stern_microstructure_meeting2026.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Sydney+Banki
- ng+and+Financial+Stability+Conference
+URL:https://sbfc.sydney.edu.au/
 UID:sydney-banking-and-financial-stability-conference-deadline@finance-co
  nference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:Deadline: Sydney Banking and Financial Stability Conference
 LOCATION:Sydney\, Australia
 DESCRIPTION:Submission deadline for Sydney Banking and Financial Stabilit
  y Conference. Conference: Nov 30 – Dec 1\, 2026\, Sydney\, Australia. B
- anking\; already held\nInformed Discourse: https://informeddiscourse.com/
- discover?tab=conferences&q=Sydney+Banking+and+Financial+Stability+Confere
- nce
+ anking\; already held\nWebsite: https://sbfc.sydney.edu.au/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-URL:https://informeddiscourse.com/discover?tab=conferences&q=Sydney+Banki
- ng+and+Financial+Stability+Conference
+URL:https://sbfc.sydney.edu.au/
 UID:sydney-banking-and-financial-stability-conference-conference@finance-
  conference-tracker
-DTSTAMP:20261218T000159Z
+DTSTAMP:20261218T000805Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261202
 SUMMARY:Sydney Banking and Financial Stability Conference
 LOCATION:Sydney\, Australia
 DESCRIPTION:Conference: Nov 30 – Dec 1\, 2026\, Sydney\, Australia. Ban
- king\; already held\nInformed Discourse: https://informeddiscourse.com/di
- scover?tab=conferences&q=Sydney+Banking+and+Financial+Stability+Conferenc
- e
+ king\; already held\nWebsite: https://sbfc.sydney.edu.au/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
